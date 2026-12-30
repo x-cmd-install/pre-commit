@@ -14,11 +14,11 @@ x install pre-commit
 
 ## Code insight
 
-Total: **15,233** lines of code across **157** files in the top 5 languages.
+Total: **15,253** lines of code across **157** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 14,761 | 530 | 3,699 | 139 |
+| Python | 14,781 | 530 | 3,703 | 139 |
 | R | 269 | 49 | 122 | 1 |
 | Sh | 63 | 19 | 13 | 13 |
 | ForgeConfig | 54 | 0 | 9 | 1 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,751 · **Forks**: 1,033 · **Open issues**: 2,330 · **Contributors**: 138
+- **Stars**: 15,755 · **Forks**: 1,034 · **Open issues**: 2,330 · **Contributors**: 138
 
 ## Totals (cumulative)
 
-- **Releases**: 120 · **Merged PRs**: 1068 · **Open PRs**: 10 · **Closed issues**: 2312 · **Open issues**: 18 · **Commits**: 2892
+- **Releases**: 120 · **Merged PRs**: 1069 · **Open PRs**: 8 · **Closed issues**: 2313 · **Open issues**: 17 · **Commits**: 2894
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 5 | 2 | 3 | 1 | 5 |
-| last60d | 2026-10-30 | 0 | 7 | 2 | 6 | 1 | 7 |
-| 90d | 2026-09-30 | 1 | 14 | 2 | 16 | 1 | 17 |
-| last180d | 2026-07-02 | 3 | 22 | 2 | 34 | 1 | 27 |
-| 360d | 2026-01-03 | 4 | 33 | 3 | 78 | 2 | 39 |
-| last720d | 2025-01-08 | 10 | 75 | 6 | 213 | 4 | 165 |
+| 30d | 2026-11-30 | 0 | 6 | 0 | 4 | 0 | 6 |
+| last60d | 2026-10-31 | 0 | 8 | 0 | 7 | 0 | 8 |
+| 90d | 2026-10-01 | 1 | 15 | 0 | 16 | 0 | 18 |
+| last180d | 2026-07-03 | 3 | 23 | 0 | 35 | 0 | 28 |
+| 360d | 2026-01-04 | 4 | 34 | 1 | 79 | 1 | 40 |
+| last720d | 2025-01-09 | 10 | 76 | 4 | 214 | 3 | 166 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for pre-commit lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:42:26Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:04:54Z._
